@@ -5,6 +5,11 @@
 ![界面1](https://gitee.com/claw-dev/claw-dev-public-images/raw/master/batch-rename-images/screenshot1.png)
 ![界面2](https://gitee.com/claw-dev/claw-dev-public-images/raw/master/batch-rename-images/screenshot2.png)
 
+## 下载安装
+
+### 微软商店（推荐）
+Windows 用户优先通过微软商店安装，支持自动更新、沙箱运行更安全：
+[批量重命名工具 - Microsoft Store](https://apps.microsoft.com/detail/9N47RMH1RQFF?hl=neutral&gl=CN&ocid=pdpshare)
 
 ## 功能介绍
 
